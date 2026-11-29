@@ -1,4 +1,4 @@
-# Project Summary
+# Claude Instructions for [PROJECT]
 
 22 NOV 2026
 
@@ -109,5 +109,5 @@ Maintain the teset suite under the **Tests** folder `tests/`
 
 The AI agent Claude is able to provide many critical functions, including design evaluation, server management, security audit, test execution, code writing, continuous integration / continuous deployment, and more. 
 
-In coordination with such an agent, and through the maticulous and diligent application of the design principles to which we hope to give life, and under the associated project management paradigm, to the end of providing an excellent and enjoyable web application, with a robust security profile, that we will now and with all good will implement the solution described above.
+In coordination with such an agent, and through the meticulous and diligent application of the design principles to which we hope to give life, and under the associated project management paradigm, to the end of providing an excellent and enjoyable web application, with a robust security profile, that we will now and with all good will implement the solution described above.
 
