@@ -85,17 +85,17 @@ The VPS baseline is as follows:
 
 #### Incident Response
 
-Document the steps for a leaked key, abuse of the site, or an outage, including [the September 502 lessons].
+Document the steps for a leaked key, abuse of the site, or an outage, including [the September 502 lessons], in the **Incident Response** document located at `docs\security\incident-response.md` . 
 
 
 #### Controls
 
-Document every control, where it is implemented, and the test that proves it, in the **Controls** document located at 
+Document every control, where it is implemented, and the test that proves it, in the **Controls** document located at `docs\security\controls.md` .
 
 
 #### Secrets
 
-Maintain an inventory of credentials, where each lives, and how to rotate it.
+Maintain an inventory of credentials, where each lives, and how to rotate itin the **Secrets** document located at `docs\security\secrets.md` . 
 
 
 ### Test Suite
