@@ -34,7 +34,19 @@ Sprint 0: Security Baseline and Documentation
 
 Sprint 1: Platform Groundwork and Initial Test Suite
 
-Sprint 2: Top Level User Interface
+Sprint 2: Top Level User Interface (landing page)
+
+Sprint 3: Database and wiring to front-end
+
+Sprint 4: Member Page (user specific content and controls)
+
+Sprint 5: Admin Page (site wide overview and controls)
+
+Sprint 6: Additional content pages
+
+Sprint 7: Legal pages: Terms and Conditions, Privacy Policy, Organisation Contact, Governing Law
+
+Sprint 8: Member subscription interface and payment gateway
 
 et cetera.
 
